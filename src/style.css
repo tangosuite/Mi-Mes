@@ -68,3 +68,5 @@ nav{border:0;box-shadow:0 -6px 24px #2a163014}nav .plus{background:var(--hot);co
 #toast{border-radius:999px;width:fit-content;max-width:calc(100% - 32px);bottom:calc(98px + env(safe-area-inset-bottom));padding:4px 8px 4px 18px;min-height:48px;gap:4px;font-size:14px;line-height:1.25;color:#fff;background:#2a1630bd;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);touch-action:none;user-select:none;-webkit-user-select:none;transition:transform .15s,opacity .15s}#toast span{padding:6px 10px 6px 0}#toast button{min-height:44px;padding:0 12px;color:#fff}.warn{border-radius:18px}
 @media(prefers-reduced-motion:no-preference){.pop i{animation:pop .55s cubic-bezier(.3,1.9,.5,1)}@keyframes pop{from{transform:scale(0)}}}
 .mic{flex:none;width:52px;padding:0;background:var(--hot);color:#2a0d05}.mic svg{width:24px;height:24px}.mic.on{background:var(--acc);color:var(--on)}
+
+.f textarea{width:100%;font:inherit;font-size:14px;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--soft);color:var(--ink);resize:none}
