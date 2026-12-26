@@ -76,3 +76,8 @@ nav{border:0;box-shadow:0 -6px 24px #2a163014}nav .plus{background:var(--hot);co
 #gm{position:absolute;border-radius:20px;box-shadow:0 0 0 3px var(--hot),0 0 0 200vmax #1a0b1fb8}
 #gc{border:1px solid var(--line);position:absolute;left:12px;right:12px;max-width:440px;margin:auto;background:var(--sf);border-radius:22px;padding:8px 16px 16px}#gc h3{font-size:20px;line-height:1.25;letter-spacing:-.02em}#gc h3+p{margin:4px 0 14px}#gc .top button{font-weight:600;color:var(--sub);padding:0 8px;margin-right:-8px}#gc [hidden]{display:none}
 @media(prefers-reduced-motion:no-preference){#gm{transition:all .22s ease-out}}
+
+/* Selector de ícono y color */
+.pk{margin:14px 0;border:1px solid var(--line);border-radius:18px;padding:8px 12px}.pk summary{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:600;cursor:pointer}
+.pkg{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:10px 0}.pkg button{height:46px;display:grid;place-items:center;border-radius:14px;background:var(--soft);color:var(--sub);padding:0}.pkg svg{width:24px;height:24px}.pkg [aria-pressed=true]{background:var(--ink);color:var(--sf)}
+.pkc{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;padding-bottom:6px}.pkc button{height:44px;display:grid;place-items:center;padding:0}.pkc button::before{content:'';width:32px;height:32px;border-radius:50%;background:var(--c)}.pkc [aria-pressed=true]::before{box-shadow:0 0 0 3px var(--sf),0 0 0 6px var(--ink)}
